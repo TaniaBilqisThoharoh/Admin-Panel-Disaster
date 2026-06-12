@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>klik search</name>
+   <tag></tag>
+   <elementGuidId>d3f8105e-b32f-49c1-b0f7-b85fc25ded13</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@value='']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=textbox[name=&quot;Search ...&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>49b99657-5b1c-4015-aabd-b88d014f9656</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Search ...</value>
+      <webElementGuid>f885b401-d895-4b60-90d5-ce53e351d5ff</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex sm:h-[48px] h-10 w-full border border-transparent bg-white text-primary px-4 py-2 sm:text-lg text-base file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-50 disabled:bg-primary-4 disabled:border-primary-4 disabled:text-primary-2 rounded-lg input-search sm:!w-[267px]</value>
+      <webElementGuid>efec7c54-386f-4da0-b12c-8e0db9ee49a8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>54d12f4d-17ce-4866-b7f5-9ff1d1a52d51</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;dark&quot;]/body[@class=&quot;h-full relative&quot;]/div[@class=&quot;flex h-screen bg-primary-1&quot;]/main[@class=&quot;mt-[74px] lg:mt-0 grow flex bg-background h-fit min-h-[calc(100vh-74px)]&quot;]/section[@class=&quot;flex-1 p-4 bg-form_view my-4 mx-2 rounded-2xl&quot;]/div[@class=&quot;flex w-full&quot;]/div[@class=&quot;fade-in min-h-full grow&quot;]/div[@class=&quot;styles_form-view__An8sg&quot;]/form[@class=&quot;max-h-[85vh] overflow-auto no-scrollbar&quot;]/div[@class=&quot;form-view__content&quot;]/div[@class=&quot;form-wrap&quot;]/div[@class=&quot;grid grid-cols-1&quot;]/div[@class=&quot;table-component&quot;]/div[@class=&quot;styles_table_header__0s2MK&quot;]/div[@class=&quot;flex gap-2 items-center&quot;]/div[1]/div[@class=&quot;flex relative justify-end w-full sm:w-max&quot;]/div[@class=&quot;w-full relative flex items-center&quot;]/input[@class=&quot;flex sm:h-[48px] h-10 w-full border border-transparent bg-white text-primary px-4 py-2 sm:text-lg text-base file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-50 disabled:bg-primary-4 disabled:border-primary-4 disabled:text-primary-2 rounded-lg input-search sm:!w-[267px]&quot;]</value>
+      <webElementGuid>7003873e-3da3-4d12-adc4-d84d7d49454f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//input[@value='']</value>
+      <webElementGuid>c357c710-be89-47ff-8027-e8f52053fa75</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//input</value>
+      <webElementGuid>552bc7b9-88a1-42d2-85e7-e3b4b4ba202f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@placeholder = 'Search ...' and @type = 'text']</value>
+      <webElementGuid>83c2a36f-2065-4150-80e9-094a339e9e05</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

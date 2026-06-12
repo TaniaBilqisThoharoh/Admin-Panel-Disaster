@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Language</name>
+   <tag></tag>
+   <elementGuidId>86855314-3784-4b5b-baab-4f8e3d0417d7</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='My account'])[1]/following::span[3]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>1dcebd29-7b1c-40a1-8a9a-4f721d1203f2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex flex-row gap-2.5 group-hover:text-primary</value>
+      <webElementGuid>0e56e4fd-d2c7-479e-b58e-ee2db135d8d4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Language</value>
+      <webElementGuid>ff0bf140-5538-4d4d-9a68-90e38ef6296d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;dark&quot;]/body[@class=&quot;h-full relative&quot;]/div[@class=&quot;flex h-screen bg-primary-1&quot;]/main[@class=&quot;mt-[74px] lg:mt-0 grow flex bg-background h-fit min-h-[calc(100vh-74px)]&quot;]/div[@class=&quot;duration-200 ease-in-out translate-x-0 transition-all fixed lg:sticky lg:top-0 lg:h-screen z-10 lg:block container-fluid&quot;]/aside[@class=&quot;sidebar !pb-0 h-screen&quot;]/div[@class=&quot;sidebar-footer -translate-y-[74px] lg:translate-y-0&quot;]/div[@class=&quot;w-full pb-4 text-white&quot;]/li[@class=&quot;sidebar-item before:bg-secondary-gunmetal group !cursor-default&quot;]/span[@class=&quot;sidebar-link&quot;]/span[@class=&quot;link-label&quot;]/div[@class=&quot;flex justify-between items-center&quot;]/span[@class=&quot;flex flex-row gap-2.5 group-hover:text-primary&quot;]</value>
+      <webElementGuid>9f0f7f81-0c60-4248-b8cd-22aba8d3e336</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='My account'])[1]/following::span[3]</value>
+      <webElementGuid>d59f722b-940f-4999-a482-79c972bcf5bb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='ENG'])[1]/preceding::span[1]</value>
+      <webElementGuid>917f5f59-9e80-4713-b3ea-b6ecd3ee8e7f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Logout'])[1]/preceding::span[2]</value>
+      <webElementGuid>008240cd-107a-4851-99e4-6b2ec6878d27</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Language']/parent::*</value>
+      <webElementGuid>96167cce-3cef-498f-b519-f19c1fee71bb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//span/div/span</value>
+      <webElementGuid>2a3a4528-067f-4e57-86f7-7fd525d5359a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Language' or . = 'Language')]</value>
+      <webElementGuid>c0b8da6c-0b63-4098-9568-06be378959a3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

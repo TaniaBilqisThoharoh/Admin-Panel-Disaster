@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Language_switch-knob</name>
+   <tag></tag>
+   <elementGuidId>957c1c4d-dadd-4ad0-bd82-676f74315b7e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.switch-knob</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//span/div/div/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>a8d96867-f69b-48f9-92a8-b78e1a087499</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>switch-knob</value>
+      <webElementGuid>b663b108-938f-4007-973e-01658175a9f9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;dark&quot;]/body[@class=&quot;h-full relative&quot;]/div[@class=&quot;flex h-screen bg-primary-1&quot;]/main[@class=&quot;mt-[74px] lg:mt-0 grow flex bg-background h-fit min-h-[calc(100vh-74px)]&quot;]/div[@class=&quot;duration-200 ease-in-out translate-x-0 transition-all fixed lg:sticky lg:top-0 lg:h-screen z-10 lg:block container-fluid&quot;]/aside[@class=&quot;sidebar !pb-0 h-screen&quot;]/div[@class=&quot;sidebar-footer -translate-y-[74px] lg:translate-y-0&quot;]/div[@class=&quot;w-full pb-4 text-white&quot;]/li[@class=&quot;sidebar-item before:bg-secondary-gunmetal group !cursor-default&quot;]/span[@class=&quot;sidebar-link&quot;]/span[@class=&quot;link-label&quot;]/div[@class=&quot;flex justify-between items-center&quot;]/div[@class=&quot;switch-wrapper&quot;]/div[@class=&quot;switch-knob&quot;]</value>
+      <webElementGuid>a3c6a732-630d-4844-b77a-5584a27d009d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//span/div/div/div</value>
+      <webElementGuid>bfb3400b-bb9c-417e-9a8d-52230f69a98b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

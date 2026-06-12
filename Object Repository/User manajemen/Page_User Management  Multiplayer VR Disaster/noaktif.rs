@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>noaktif</name>
+   <tag></tag>
+   <elementGuidId>68a9496d-4d37-4d48-8e4f-12f7bebb1d02</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='Only active users can enter'])[1]/following::div[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.slider-right-md</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>div >> internal:has-text=/^Active$/ >> div</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>fa3a557f-7673-49f7-bf90-97d4a299bbe5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>slider-right-md</value>
+      <webElementGuid>af953f03-0ae2-45eb-b3f0-6e127d440df9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;dark&quot;]/body[@class=&quot;h-full relative&quot;]/div[@class=&quot;flex h-screen bg-primary-1&quot;]/main[@class=&quot;mt-[74px] lg:mt-0 grow flex bg-background h-fit min-h-[calc(100vh-74px)]&quot;]/section[@class=&quot;flex-1 p-4 bg-form_view my-4 mx-2 rounded-2xl&quot;]/div[@class=&quot;flex w-full&quot;]/div[@class=&quot;fade-in min-h-full grow&quot;]/div[@class=&quot;styles_form-view__An8sg&quot;]/form[@class=&quot;bg-transparent py-[15px]&quot;]/div[@class=&quot;form-view__content&quot;]/div[@class=&quot;form-wrap&quot;]/div[@class=&quot;space-y-[30px]&quot;]/div[7]/div[@class=&quot;switch-right-primary switch-md tooltip tooltip-bottom&quot;]/div[@class=&quot;slider-right-md&quot;]</value>
+      <webElementGuid>14db0701-6ee0-420b-ae6d-c60c2a1b1dd1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Only active users can enter'])[1]/following::div[2]</value>
+      <webElementGuid>f474e3c6-8965-478c-b529-ccfd7fbb8fb9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Siswa'])[1]/following::div[3]</value>
+      <webElementGuid>0beb448f-96d0-4347-83c1-6eb045001df8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Active'])[1]/preceding::div[1]</value>
+      <webElementGuid>eed12467-a6e3-4a4c-8770-2075e5ba0223</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Save'])[1]/preceding::div[1]</value>
+      <webElementGuid>48b7c4b7-d927-4e47-a941-c8940d54386a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[7]/div/div</value>
+      <webElementGuid>5f231820-0140-429d-b4c5-2661ffcefc76</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

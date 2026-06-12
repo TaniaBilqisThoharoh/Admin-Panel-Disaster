@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_DisasterDisaster</name>
+   <tag></tag>
+   <elementGuidId>901c1cb5-7de0-4fb2-8f5d-2b0ffdcd44b8</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='Logout'])[1]/following::div[5]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>0bfa9c98-6f2c-4807-a6f0-285dd114a9fc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex items-end lg:items-center lg:gap-4 gap-1 lg:flex-row flex-col</value>
+      <webElementGuid>912b26a3-128c-4ede-9e86-e03ab163e78e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>DisasterDisaster</value>
+      <webElementGuid>94413b17-f6db-4a6b-988d-4f847925769f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;dark&quot;]/body[@class=&quot;h-full relative&quot;]/div[@class=&quot;flex h-screen bg-primary-1&quot;]/main[@class=&quot;mt-[74px] lg:mt-0 grow flex bg-background h-fit min-h-[calc(100vh-74px)]&quot;]/section[@class=&quot;flex-1 p-4 bg-form_view my-4 mx-2 rounded-2xl&quot;]/div[@class=&quot;flex w-full&quot;]/div[@class=&quot;fade-in min-h-full grow&quot;]/div[@class=&quot;styles_form-view__An8sg&quot;]/div[@class=&quot;styles_form-view__header__ubJpY&quot;]/div[@class=&quot;flex items-end lg:items-center lg:gap-4 gap-1 lg:flex-row flex-col&quot;]</value>
+      <webElementGuid>9b291c2f-5661-4911-9ce0-2e3965c6a326</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Logout'])[1]/following::div[5]</value>
+      <webElementGuid>2adf7ea9-e091-40d4-8bd4-e435e6bd0a5d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='ENG'])[1]/following::div[5]</value>
+      <webElementGuid>f317ade7-f138-4874-9ea1-5edaf1f3ec54</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//section/div/div/div/div/div</value>
+      <webElementGuid>0a07f651-cbcd-4a2d-8883-50eff5c284f8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'DisasterDisaster' or . = 'DisasterDisaster')]</value>
+      <webElementGuid>6d99e291-ab12-4e92-b5ed-525b0f1f0fdb</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

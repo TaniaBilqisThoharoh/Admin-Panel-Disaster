@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>h2_Pengguna</name>
+   <tag></tag>
+   <elementGuidId>f8703fcd-6375-493d-9eb9-de0b6cd50deb</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>h2.styles_title__o_6SE</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='Keluar'])[1]/following::h2[1]</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[(text() = 'User' or . = 'User')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>h2</value>
+      <webElementGuid>f9db7a02-eab5-43da-8d72-0ba049cd26e2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>styles_title__o_6SE</value>
+      <webElementGuid>7c4090d3-62b2-4d8a-9804-93f96687a806</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>User</value>
+      <webElementGuid>3ef14a89-9f6c-4910-bd97-4c95b7028d6f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;dark&quot;]/body[@class=&quot;h-full relative&quot;]/div[@class=&quot;flex h-screen bg-primary-1&quot;]/main[@class=&quot;mt-[74px] lg:mt-0 grow flex bg-background h-fit min-h-[calc(100vh-74px)]&quot;]/section[@class=&quot;flex-1 p-4 bg-form_view my-4 mx-2 rounded-2xl&quot;]/div[@class=&quot;flex w-full&quot;]/div[@class=&quot;fade-in min-h-full grow&quot;]/div[@class=&quot;styles_form-view__An8sg&quot;]/div[@class=&quot;styles_form-view__header__ubJpY&quot;]/div[@class=&quot;flex items-end lg:items-center lg:gap-4 gap-1 lg:flex-row flex-col&quot;]/h2[@class=&quot;styles_title__o_6SE&quot;]</value>
+      <webElementGuid>72f39554-e15c-4db9-b91d-df55495d7f66</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Keluar'])[1]/following::h2[1]</value>
+      <webElementGuid>bbadbb0a-88ec-4efa-80c2-e8f6bf84b520</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='IDN'])[1]/following::h2[1]</value>
+      <webElementGuid>f25cbd0e-95f5-402c-858c-e06d4563feb7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Pengguna'])[2]/preceding::h2[1]</value>
+      <webElementGuid>c62765b8-58fb-488f-94d3-a49025fd1815</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Menampilkan 1 sampai 10 dari 48 data.'])[1]/preceding::h2[1]</value>
+      <webElementGuid>198c07b6-108c-430d-b05a-622bae672406</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Pengguna']/parent::*</value>
+      <webElementGuid>ec8526c7-cb42-4212-a4fb-ecbe81f1c1d5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//h2</value>
+      <webElementGuid>04b6603f-a5e0-4b86-9c96-20c00b5dbe45</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//h2[(text() = 'Pengguna' or . = 'Pengguna')]</value>
+      <webElementGuid>ceeaaab5-dabf-4578-ad27-382603521ed4</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

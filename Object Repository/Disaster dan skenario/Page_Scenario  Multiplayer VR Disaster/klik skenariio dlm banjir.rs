@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>klik skenariio dlm banjir</name>
+   <tag></tag>
+   <elementGuidId>32bb3bd8-8a94-4cd8-a0fa-14735cce5aac</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='cell-title_content-24']/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#cell-title_content-24 > div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Kesiagaan Awal terhadap Banjir saat Berada di Permukiman Dekat Sungai&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>8e0a5f33-10e5-4fd7-bbad-b3c40b4318a3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-tag</name>
+      <type>Main</type>
+      <value>allowRowEvents</value>
+      <webElementGuid>3b78fcc9-38d2-4991-9586-dc80e7adf8ad</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Kesiagaan Awal terhadap Banjir saat Berada di Permukiman Dekat Sungai</value>
+      <webElementGuid>cbdd69cc-205d-4a4e-b808-8b59633da63a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;cell-title_content-24&quot;)/div[1]</value>
+      <webElementGuid>d856492e-61f0-4911-b96b-2616ad5935c7</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='cell-title_content-24']/div</value>
+      <webElementGuid>1f61bffa-aeac-4d4c-85b4-ab21b21099d1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Action'])[1]/following::div[6]</value>
+      <webElementGuid>bf81d3fb-038f-4a5b-8cc0-fc3656339798</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='▲'])[4]/following::div[9]</value>
+      <webElementGuid>326791a7-9326-47c2-9e53-651f32d8396b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Banjir'])[2]/preceding::div[1]</value>
+      <webElementGuid>3bfa0d13-ff17-471d-861e-70578ce1aed6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Edit'])[1]/preceding::div[7]</value>
+      <webElementGuid>85da04a5-d7a2-4fa0-8420-d11008ec8dac</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Kesiagaan Awal terhadap Banjir saat Berada di Permukiman Dekat Sungai']/parent::*</value>
+      <webElementGuid>40c28634-2d68-44ed-b1b1-1b9a9223ff5e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div[2]/div</value>
+      <webElementGuid>9d54cfee-c8c3-449b-b194-016821840420</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Kesiagaan Awal terhadap Banjir saat Berada di Permukiman Dekat Sungai' or . = 'Kesiagaan Awal terhadap Banjir saat Berada di Permukiman Dekat Sungai')]</value>
+      <webElementGuid>81a917e5-8ab1-4d63-b806-6f392c761d02</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

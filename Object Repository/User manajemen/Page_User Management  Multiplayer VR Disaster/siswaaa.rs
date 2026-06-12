@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>siswaaa</name>
+   <tag></tag>
+   <elementGuidId>1dcc4afa-a6bc-4bd3-acf1-e411af3b8551</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='filter-content']/div[2]/div/div[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#filter-content >> internal:text=&quot;Siswa&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>6d37840a-b830-425d-86ef-b758424a2eb5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>inline-flex items-center border sm:text-base text-sm transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 h-[27px] sm:h-[32px] text-foreground rounded-2xl p-4 border-primary-4 hover:cursor-pointer hover:border-primary hover:bg-primary hover:text-white</value>
+      <webElementGuid>f2520d07-1ee2-49e2-a4ed-c0b7c807e3d9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Siswa</value>
+      <webElementGuid>39df53cc-d2d6-44c6-af5d-64d00033c039</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;filter-content&quot;)/div[@class=&quot;mt-8&quot;]/div[@class=&quot;flex flex-wrap gap-2  w-full&quot;]/div[@class=&quot;inline-flex items-center border sm:text-base text-sm transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 h-[27px] sm:h-[32px] text-foreground rounded-2xl p-4 border-primary-4 hover:cursor-pointer hover:border-primary hover:bg-primary hover:text-white&quot;]</value>
+      <webElementGuid>e27c6799-4793-46fb-bef4-04ce5d7bcafe</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='filter-content']/div[2]/div/div[2]</value>
+      <webElementGuid>ef931db8-8652-48c4-9493-a26ac48d4a92</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Instruktur'])[1]/following::div[1]</value>
+      <webElementGuid>d1e9b316-8abd-4c18-850f-43de97c60046</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Filter berdasarkan Role'])[1]/following::div[3]</value>
+      <webElementGuid>b426ebde-83ef-49c7-95fd-986b78c489ac</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Filter berdasarkan Status'])[1]/preceding::div[1]</value>
+      <webElementGuid>0a4324f2-2e72-4d9b-bd8f-9a50722b733f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Aktif'])[11]/preceding::div[1]</value>
+      <webElementGuid>378c6a68-9499-48ec-aac9-5ebfb2193032</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div/div[2]/div/div[2]</value>
+      <webElementGuid>e948a527-7d39-41c3-9445-6c210c251665</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Siswa' or . = 'Siswa')]</value>
+      <webElementGuid>056d4472-efd0-43d5-bfba-3024c2f69f63</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

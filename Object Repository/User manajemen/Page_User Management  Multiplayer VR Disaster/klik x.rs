@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>klik x</name>
+   <tag></tag>
+   <elementGuidId>6a372a88-73ae-4940-8862-8c9188e203d4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[2]/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>725af619-2441-4ee5-9795-794028326378</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>disaster-icon-close before:!text-primary sm:text-base text-sm cursor-pointer</value>
+      <webElementGuid>e47ca87d-f959-4ec5-a869-5323cbb7e999</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>c0885c42-5fc0-4e6c-9282-d152a3a8f31d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>d81c5046-d884-473e-8a41-43c52b87dea3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;dark&quot;]/body[@class=&quot;h-full relative&quot;]/div[@class=&quot;flex h-screen bg-primary-1&quot;]/main[@class=&quot;mt-[74px] lg:mt-0 grow flex bg-background h-fit min-h-[calc(100vh-74px)]&quot;]/section[@class=&quot;flex-1 p-4 bg-form_view my-4 mx-2 rounded-2xl&quot;]/div[@class=&quot;flex w-full&quot;]/div[@class=&quot;fade-in min-h-full grow&quot;]/div[@class=&quot;styles_form-view__An8sg&quot;]/form[@class=&quot;max-h-[85vh] overflow-auto no-scrollbar&quot;]/div[@class=&quot;form-view__content&quot;]/div[@class=&quot;form-wrap&quot;]/div[@class=&quot;grid grid-cols-1&quot;]/div[@class=&quot;table-component&quot;]/div[@class=&quot;styles_table_header__0s2MK&quot;]/div[@class=&quot;flex gap-2 items-center&quot;]/div[1]/div[@class=&quot;flex relative justify-end w-full sm:w-max&quot;]/div[@class=&quot;absolute top-[55%] right-2.5 -translate-y-2/4&quot;]/i[@class=&quot;disaster-icon-close before:!text-primary sm:text-base text-sm cursor-pointer&quot;]</value>
+      <webElementGuid>e30bb6ce-d33f-4c06-979f-e106e51000a4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/i</value>
+      <webElementGuid>50b10e10-e65e-490e-85cf-9f1d54f87940</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

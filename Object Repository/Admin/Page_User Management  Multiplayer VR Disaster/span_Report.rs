@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Report</name>
+   <tag></tag>
+   <elementGuidId>f335990d-e160-461d-b430-40ec897a0e98</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='My account'])[1]/preceding::span[1]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>38bba1df-1bc0-4692-afc3-6f31d5692e44</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>group-hover:text-primary</value>
+      <webElementGuid>f7230547-4c03-4bd9-80b1-d74f6b8fcf24</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Report </value>
+      <webElementGuid>39157e7c-8b43-4b9d-a041-f33fc8aceaa4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;dark&quot;]/body[@class=&quot;h-full relative&quot;]/div[@class=&quot;flex h-screen bg-primary-1&quot;]/main[@class=&quot;mt-[74px] lg:mt-0 grow flex bg-background h-fit min-h-[calc(100vh-74px)]&quot;]/div[@class=&quot;duration-200 ease-in-out translate-x-0 transition-all fixed lg:sticky lg:top-0 lg:h-screen z-10 lg:block container-fluid&quot;]/aside[@class=&quot;sidebar !pb-0 h-screen&quot;]/ul[@class=&quot;sidebar-menu&quot;]/div[@class=&quot;w-full&quot;]/li[@class=&quot;sidebar-item before:bg-secondary-gunmetal group&quot;]/a[@class=&quot;sidebar-link&quot;]/span[@class=&quot;link-label&quot;]/span[@class=&quot;group-hover:text-primary&quot;]</value>
+      <webElementGuid>24b6ad7c-5f16-433b-b55e-be47a213e1fe</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='My account'])[1]/preceding::span[1]</value>
+      <webElementGuid>efe8a2dc-bad4-4746-8fae-2df8e37c5adc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Language'])[1]/preceding::span[4]</value>
+      <webElementGuid>fc964a38-c530-4ac2-9472-ff75eec75ff3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Report']/parent::*</value>
+      <webElementGuid>a1ac4894-4bda-4a20-a78d-ffb55c885f2e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//li[3]/a/span/span</value>
+      <webElementGuid>6f0c70bf-99b8-46b8-9236-5999c6c5e28f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = ' Report ' or . = ' Report ')]</value>
+      <webElementGuid>ed5ee740-229e-405f-872d-c7deb51564c4</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>inaktif</name>
+   <tag></tag>
+   <elementGuidId>dba25f72-e12e-4ea7-ba82-c1fbb7dc7296</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='filter-content']/div[3]/div/div[2]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#filter-content >> internal:text=&quot;Inactive&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>ed5d4e21-702b-4193-9a3f-69d2297c900a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>inline-flex items-center border sm:text-base text-sm transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 h-[27px] sm:h-[32px] text-foreground rounded-2xl p-4 border-primary-4 hover:cursor-pointer hover:border-primary hover:bg-primary hover:text-white</value>
+      <webElementGuid>76ec7ec6-fb9e-446d-bf96-76c0561259cd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Inactive</value>
+      <webElementGuid>80291f8f-8aae-41de-9836-ae3b6bca5919</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;filter-content&quot;)/div[@class=&quot;mt-8&quot;]/div[@class=&quot;flex flex-wrap gap-2  w-full&quot;]/div[@class=&quot;inline-flex items-center border sm:text-base text-sm transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 h-[27px] sm:h-[32px] text-foreground rounded-2xl p-4 border-primary-4 hover:cursor-pointer hover:border-primary hover:bg-primary hover:text-white&quot;]</value>
+      <webElementGuid>ee87b956-5bbe-43bf-97b6-9fa65f6ba0a3</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='filter-content']/div[3]/div/div[2]</value>
+      <webElementGuid>47f2357f-9a7e-4e57-b85e-5f387b5fad96</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Active'])[10]/following::div[1]</value>
+      <webElementGuid>85d5f900-4cd3-4d1b-906a-6cb4ad26c523</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Filter by Status'])[1]/following::div[3]</value>
+      <webElementGuid>885e494e-be6c-4f1e-95ab-9ba408b1897b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Apply Filter'])[1]/preceding::div[1]</value>
+      <webElementGuid>1603400e-df60-4068-9336-07a930231228</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/div[2]</value>
+      <webElementGuid>8033c363-4b43-4bc8-aa69-2c748c4b8f6c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Inactive' or . = 'Inactive')]</value>
+      <webElementGuid>674ea8f8-9dc0-4305-9b98-90faf841fd01</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

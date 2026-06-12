@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Disaster_flex smh-48px h-10 w-full border border-transparent bg-white text-primary px-4 py-2 smtext-lg text-base fileborder-0 filebg-transparent filetext-sm filefont-medium placeholdertext-muted-foreground focus-vi</name>
+   <tag></tag>
+   <elementGuidId>10c9d86a-3403-4288-bddd-e4122c0fd26f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@value='']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=textbox[name=&quot;Search Disaster&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>0bd31bc3-9c94-4f18-873c-9a0644336e02</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>flex sm:h-[48px] h-10 w-full border border-transparent bg-white text-primary px-4 py-2 sm:text-lg text-base file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-50 disabled:bg-primary-4 disabled:border-primary-4 disabled:text-primary-2 rounded-lg input-search sm:!w-[267px]</value>
+      <webElementGuid>32358e82-6b21-4df4-9c98-4f38777555bb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Search Disaster</value>
+      <webElementGuid>98b18d0c-4b5a-4eb9-8d00-073d12ab5b83</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>cfcc06de-ea80-4d9c-be95-172821a37eb5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[@class=&quot;dark&quot;]/body[@class=&quot;h-full relative&quot;]/div[@class=&quot;flex h-screen bg-primary-1&quot;]/main[@class=&quot;mt-[74px] lg:mt-0 grow flex bg-background h-fit min-h-[calc(100vh-74px)]&quot;]/section[@class=&quot;flex-1 p-4 bg-form_view my-4 mx-2 rounded-2xl&quot;]/div[@class=&quot;flex w-full&quot;]/div[@class=&quot;fade-in min-h-full grow&quot;]/div[@class=&quot;styles_form-view__An8sg&quot;]/form[1]/div[@class=&quot;form-view__content&quot;]/div[@class=&quot;form-wrap&quot;]/div[@class=&quot;grid grid-cols-1&quot;]/div[@class=&quot;table-component&quot;]/div[@class=&quot;styles_table_header__0s2MK&quot;]/div[@class=&quot;flex gap-2 items-center&quot;]/div[1]/div[@class=&quot;flex relative justify-end w-full sm:w-max&quot;]/div[@class=&quot;w-full relative flex items-center&quot;]/input[@class=&quot;flex sm:h-[48px] h-10 w-full border border-transparent bg-white text-primary px-4 py-2 sm:text-lg text-base file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-50 disabled:bg-primary-4 disabled:border-primary-4 disabled:text-primary-2 rounded-lg input-search sm:!w-[267px]&quot;]</value>
+      <webElementGuid>9e851b35-039e-4bb6-91a9-56bf0175f409</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//input[@value='']</value>
+      <webElementGuid>e1cad8aa-832d-44a6-b9b4-28217bbc7341</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//input</value>
+      <webElementGuid>f95d0cc0-e382-475b-9d56-5143c59a55ef</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@placeholder = 'Search Disaster' and @type = 'text']</value>
+      <webElementGuid>ff432f59-a734-42b6-9b89-dc806ff569e4</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

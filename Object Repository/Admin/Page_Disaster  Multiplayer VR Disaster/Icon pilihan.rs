@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>Icon pilihan</name>
+   <tag></tag>
+   <elementGuidId>9e07dfa5-d5f3-445a-ab3e-2a4506cc5b1f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='radix-:rj:']/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>46f78858-31de-4ff7-99e9-c3c3b2c9ed9d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>disaster-icon-arrow-left sm:text-base text-sm relative right-3 w-4 h-4 transition-transform duration-200 shrink-0 text-primary-white group-hover:text-primary-chinese-black</value>
+      <webElementGuid>0cc1f30e-652b-45b2-89b1-20df162de1f5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>e6e9a244-7469-4e8a-8103-aa6a432da5b8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>859ce410-dd75-4f28-b157-dcc27f842f06</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;radix-:rj:&quot;)/i[@class=&quot;disaster-icon-arrow-left sm:text-base text-sm relative right-3 w-4 h-4 transition-transform duration-200 shrink-0 text-primary-white group-hover:text-primary-chinese-black&quot;]</value>
+      <webElementGuid>db9788ae-8c27-456a-b962-daf947038e59</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//button[@id='radix-:rj:']/i</value>
+      <webElementGuid>08bceae7-552a-4f4f-a265-96b62d944fac</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button/i</value>
+      <webElementGuid>faba0704-2c73-4e17-8b51-71bfeb67a633</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

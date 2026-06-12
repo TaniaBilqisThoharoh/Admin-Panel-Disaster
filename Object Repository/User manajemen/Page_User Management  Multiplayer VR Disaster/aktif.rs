@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>aktif</name>
+   <tag></tag>
+   <elementGuidId>7048c365-3535-4c68-a9e3-34c931a8cb27</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='filter-content']/div[3]/div/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#filter-content >> internal:text=&quot;Aktif&quot;s</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>40f2e3de-6b33-4eef-af32-1bdf38fd6195</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>inline-flex items-center border sm:text-base text-sm transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 h-[27px] sm:h-[32px] text-foreground rounded-2xl p-4 border-primary-4 hover:cursor-pointer hover:border-primary hover:bg-primary hover:text-white</value>
+      <webElementGuid>88bce274-67e6-402c-ad88-f971b17a2f07</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Aktif</value>
+      <webElementGuid>6f9ec26f-18ae-415f-8f3d-3fa610cde9a5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;filter-content&quot;)/div[@class=&quot;mt-8&quot;]/div[@class=&quot;flex flex-wrap gap-2  w-full&quot;]/div[@class=&quot;inline-flex items-center border sm:text-base text-sm transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 h-[27px] sm:h-[32px] text-foreground rounded-2xl p-4 border-primary-4 hover:cursor-pointer hover:border-primary hover:bg-primary hover:text-white&quot;]</value>
+      <webElementGuid>8c74a472-cf85-414b-8eb7-2d7baf3117bf</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='filter-content']/div[3]/div/div</value>
+      <webElementGuid>14759465-96c2-4cb4-b93b-170ec3f86d7a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Filter berdasarkan Status'])[1]/following::div[2]</value>
+      <webElementGuid>9f622fd0-9584-49be-93e0-157a685c0469</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Siswa'])[11]/following::div[3]</value>
+      <webElementGuid>f8e03311-34b8-4b46-b25f-71810f14a85e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tidak Aktif'])[1]/preceding::div[1]</value>
+      <webElementGuid>2d3d841c-e23b-42a9-bc85-bf6ac87de1e4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Terapkan Filter'])[1]/preceding::div[2]</value>
+      <webElementGuid>350ace8a-a3cb-44f3-be1a-294e2f045d06</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div/div[3]/div/div</value>
+      <webElementGuid>ba002857-34e4-441f-8b9a-c2e61014d4a9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Aktif' or . = 'Aktif')]</value>
+      <webElementGuid>d4dbcdc6-c29b-4653-98f1-660b75f432ee</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

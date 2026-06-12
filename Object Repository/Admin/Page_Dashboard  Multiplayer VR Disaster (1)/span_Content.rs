@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Content</name>
+   <tag></tag>
+   <elementGuidId>8828c7d2-1984-4cc0-ad6c-50918d0a15c6</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='radix-:r3:']/li/span/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>span.sidebar-link > span.link-label</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>b430c3f4-4b8b-4517-b157-b3be5ffc390a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>link-label</value>
+      <webElementGuid>bb44d26a-2e2f-46e5-80c9-02490708240d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Content</value>
+      <webElementGuid>4967245e-10fa-4703-ad89-81b32da1f119</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;radix-:r3:&quot;)/li[@class=&quot;sidebar-item before:bg-secondary-gunmetal hover:!bg-transparent&quot;]/span[@class=&quot;sidebar-link&quot;]/span[@class=&quot;link-label&quot;]</value>
+      <webElementGuid>afe5db03-ce67-4ee4-8666-175b9f364e2b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//button[@id='radix-:r3:']/li/span/span</value>
+      <webElementGuid>45187388-4f84-42d8-924a-33901f888f85</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//li/span/span</value>
+      <webElementGuid>f168cd43-765e-4574-9a3d-7152e9abcb50</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = ' Content' or . = ' Content')]</value>
+      <webElementGuid>37b36b06-2224-474d-bac0-41f8890e5fd6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

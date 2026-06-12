@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>menu Content</name>
+   <tag></tag>
+   <elementGuidId>27b9ef38-a75c-483f-aaae-0ceaa231fe23</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>span.sidebar-link > span.link-label</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='radix-:rj:']/li/span/span</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[(text() = ' Content' or . = ' Content')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>bcba4744-e3ad-45e4-a6ef-e773b014ef4e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>link-label</value>
+      <webElementGuid>a67ec6a7-260b-41c6-bf4d-3cf37af5b70a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Content</value>
+      <webElementGuid>443f6bc3-6ee7-4688-bc79-708ed48b68e5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;radix-:rj:&quot;)/li[@class=&quot;sidebar-item before:bg-secondary-gunmetal hover:!bg-transparent&quot;]/span[@class=&quot;sidebar-link&quot;]/span[@class=&quot;link-label&quot;]</value>
+      <webElementGuid>3f2affcb-fa37-4ba5-a6f8-f9eb9ec81dd8</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//button[@id='radix-:rj:']/li/span/span</value>
+      <webElementGuid>70f09d9b-e6db-46a7-8ef5-12b80ada1487</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//li/span/span</value>
+      <webElementGuid>fa6fbd5e-ab4e-4481-90dd-745e677bb667</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = ' Content' or . = ' Content')]</value>
+      <webElementGuid>db016aa2-2e33-490b-a14e-67924dea1a69</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

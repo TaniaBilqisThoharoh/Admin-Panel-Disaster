@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>banjir</name>
+   <tag></tag>
+   <elementGuidId>8c78c902-7ec0-4827-81e7-2c2c6bdd8247</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='filter-content']/div[2]/div/div[4]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#filter-content >> internal:text=&quot;Banjir&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>df2205ee-c86a-46db-af40-3a2a13e4a45c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>inline-flex items-center border sm:text-base text-sm transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 h-[27px] sm:h-[32px] text-foreground rounded-2xl p-4 border-primary-4 hover:cursor-pointer hover:border-primary hover:bg-primary hover:text-white</value>
+      <webElementGuid>892021aa-fe84-4c7c-a31a-d124499861de</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Banjir</value>
+      <webElementGuid>b60d46de-bf7c-475d-96f6-ef633cee703e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;filter-content&quot;)/div[@class=&quot;mt-8&quot;]/div[@class=&quot;flex flex-wrap gap-2  w-full&quot;]/div[@class=&quot;inline-flex items-center border sm:text-base text-sm transition-colors focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2 h-[27px] sm:h-[32px] text-foreground rounded-2xl p-4 border-primary-4 hover:cursor-pointer hover:border-primary hover:bg-primary hover:text-white&quot;]</value>
+      <webElementGuid>a152cc22-2780-4171-8843-8979fa878eb1</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='filter-content']/div[2]/div/div[4]</value>
+      <webElementGuid>489343f4-7bb4-4297-b49d-16226a823baa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Erupsi Gunung Api'])[3]/following::div[1]</value>
+      <webElementGuid>b4223f33-bfe1-467c-a618-25f1fcd94cda</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tsunami'])[2]/following::div[2]</value>
+      <webElementGuid>d0d92ff9-748d-4184-be78-c80cdd7e23a7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Apply Filter'])[1]/preceding::div[1]</value>
+      <webElementGuid>cb675178-8d88-4b33-a46b-9e34cabf4bad</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div/div[2]/div/div[4]</value>
+      <webElementGuid>08e5fc32-0a06-4734-8b1f-8ae609e04727</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Banjir' or . = 'Banjir')]</value>
+      <webElementGuid>b8f1eb93-3a03-4659-90ea-ab00d6882a8e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
